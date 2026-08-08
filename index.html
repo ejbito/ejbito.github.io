@@ -1,120 +1,157 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Academic website for Ethan Bito, honours student at RMIT University."
-    >
-    <title>Ethan Bito</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="styles.css">
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ethan Bito, undergraduate researcher at RMIT University.">
+  <title>Ethan Bito</title>
 
-  <body>
-    <main class="container site-container py-5">
-      <header class="site-header mb-5 pb-4">
-        <h1 class="mb-2">Ethan Bito</h1>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
 
-        <div class="email-line mb-2">
-          s4102812 AT student.rmit.edu.au
-        </div>
+<body>
+  <main id="top" class="container-narrow">
+    <section id="about" class="hero-section scroll-target">
+      <div class="hero-grid">
+        <figure class="hero-photo-wrap">
+          <img
+            class="hero-photo"
+            src="assets/avatar.png"
+            alt="Portrait of Ethan Bito"
+            onerror="this.parentElement.hidden = true;"
+          >
+        </figure>
 
-        <div class="social-links">
-          <span>[<a href="https://github.com/ejbito">GitHub</a>]</span>
-          <span>[<a href="https://www.linkedin.com/in/ethan-bito/">LinkedIn</a>]</span>
-          <span>[<a href="https://scholar.google.com/citations?user=86PCtk8AAAAJ&amp;hl=en">Google Scholar</a>]</span>
-        </div>
-      </header>
+        <div class="hero-bio">
+          <h1>Ethan Bito</h1>
+          <p class="affiliation">s4102812 AT student.rmit.edu.au</p>
 
-      <section id="about" class="mb-4" aria-labelledby="about-heading">
-        <p>
-          I am an undergraduate honours student at <a href="https://www.rmit.edu.au/">RMIT University</a> in
-          Melbourne, Australia. My research interests are broadly in
-          <strong>recommender systems</strong>,
-          <strong>information retrieval</strong>, and
-          <strong>natural language processing</strong>.
-          I am supervised by <a href="https://scholar.google.com/citations?user=ZZl7bW8AAAAJ&amp;hl=en">Yongli Ren</a> and
-          <a href="https://scholar.google.com/citations?user=Lwso-psAAAAJ&amp;hl=en">Estrid He</a>.
-        </p>
-
-        <p class="alert alert-light border opportunity-note">
-          I am looking for PhD opportunities starting in 2027.
-        </p>
-      </section>
-
-      <section id="research" class="mb-5" aria-labelledby="research-heading">
-        <div class="summary-box p-4">
-          <p class="mb-2">
-            <strong id="research-heading">Research Summary</strong>
+          <p>
+            I'm an undergraduate researcher at <a href="https://www.rmit.edu.au/">RMIT University</a> in Melbourne,
+            Australia. My research interests include recommender systems,
+            information retrieval, and large language models.
           </p>
 
           <p>
-            My current research focuses on reliable LLM-based recommendation and ranking,
-            with an emphasis on bias, robustness, and evaluation. This work explores:
+            I'm supervised by 
+            <a href="https://scholar.google.com/citations?user=ZZl7bW8AAAAJ&amp;hl=en">Yongli Ren</a>
+            and
+            <a href="https://scholar.google.com/citations?user=Lwso-psAAAAJ&amp;hl=en">Estrid He</a>
+            on understanding and improving LLM-based recommendation.
           </p>
 
-          <ul class="mb-0">
-            <li>
-              <strong>Position bias and order sensitivity</strong>, studying how candidate
-              ordering affects LLM-based recommendation, reranking stability, and evaluation
-              outcomes.
-            </li>
-            <li>
-              <strong>Evaluation of LLM-based ranking systems</strong>, analysing how prompt
-              design, ranking setup, and experimental conditions influence measured
-              performance and reliability.
-            </li>
-            <li>
-              <strong>Learning-to-rank with natural language item representations</strong>,
-              adapting ranking formulations to recommendation settings where user histories
-              and candidate items are represented through language.
-            </li>
-          </ul>
+          <p class="phd-notice">I'm looking for PhD opportunities starting in 2027.</p>
+
+          <p class="social-links">
+            <a href="https://scholar.google.com/citations?user=86PCtk8AAAAJ&amp;hl=en">Google Scholar</a>
+            &middot;
+            <a href="https://www.linkedin.com/in/ethan-bito/">LinkedIn</a>
+            &middot;
+            <a href="https://github.com/ejbito">GitHub</a>
+          </p>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="publications" class="mb-5" aria-labelledby="publications-heading">
-        <h2 id="publications-heading" class="section-heading">Publications</h2>
+    <section id="publications" class="content-section scroll-target">
+      <h2>Publications</h2>
+      <h3 class="year-heading">2026</h3>
 
-        <div class="publication-year">2026</div>
-        <ol class="publication-list">
-          <li id="paper-invarirank">
-            <div>
-              <span class="paper-title">One Pass, Any Order: Position-Invariant Listwise Reranking for LLM-Based Recommendation</span>
-            </div>
-            <div>
-              Ethan Bito, Yongli Ren, Estrid He
-            </div>
-            <div class="publication-venue">
-              Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR'26), 2026
-            </div>
-            <div class="paper-links">
-              <span>[<a href="https://arxiv.org/abs/2604.27599">paper</a>]</span>
-              <span>[<a href="https://github.com/ejbito/InvariRank">code</a>]</span>
-            </div>
-          </li>
-        </ol>
+      <ul class="publication-list">
+        <li class="bibliography-entry" id="paper-preference-consistency">
+          <p class="publication-title">Position Bias Undermines Preference Consistency in Listwise LLM-Based Reranking.</p>
+          <p><strong>Ethan Bito</strong>, Yongli Ren, Estrid He.</p>
+          <p><span class="venue-badge">RecSys 2026</span> Proceedings of the 20th ACM Conference on Recommender Systems.</p>
+          <p class="publication-links">
+            <a href="https://arxiv.org/abs/2608.03091">arXiv</a>
+            &middot;
+            <a href="https://github.com/ejbito/InvariRank">Code</a>
+          </p>
+        </li>
 
-        <h2 id="preprints-heading" class="section-heading">Preprints</h2>
+        <li class="bibliography-entry" id="paper-invarirank">
+          <p class="publication-title">One Pass, Any Order: Position-Invariant Listwise Reranking for LLM-Based Recommendation.</p>
+          <p><strong>Ethan Bito</strong>, Yongli Ren, Estrid He.</p>
+          <p><span class="venue-badge">SIGIR 2026</span> Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval.</p>
+          <p class="publication-links">
+            <a href="https://dl.acm.org/doi/abs/10.1145/3805712.3809952">ACM</a>
+            &middot;
+            <a href="https://arxiv.org/abs/2604.27599">arXiv</a>
+            &middot;
+            <a href="https://github.com/ejbito/InvariRank">Code</a>
+          </p>
+        </li>
+      </ul>
+    </section>
 
-        <div class="publication-year">2025</div>
-        <ol class="publication-list">
-          <li id="paper-evalposbias">
-            <div>
-              <span class="paper-title">Evaluating Position Bias in Large Language Model Recommendation</span>
-            </div>
-            <div>
-              Ethan Bito, Yongli Ren, Estrid He
-            </div>
-            <div class="publication-venue">arXiv:2508.02020</div>
-            <div class="paper-links">
-              <span>[<a href="https://arxiv.org/abs/2508.02020">paper</a>]</span>
-            </div>
-          </li>
-        </ol>
-      </section>
-    </main>
-  </body>
+    <section id="preprints" class="content-section scroll-target">
+      <h2>Preprints</h2>
+      <h3 class="year-heading">2025</h3>
+
+      <ul class="publication-list">
+        <li class="bibliography-entry" id="paper-evalposbias">
+          <p class="publication-title">Evaluating Position Bias in Large Language Model Recommendation.</p>
+          <p><strong>Ethan Bito</strong>, Yongli Ren, Estrid He.</p>
+          <p><em>arXiv:2508.02020.</em></p>
+          <p class="publication-links">
+            <a href="https://arxiv.org/abs/2508.02020">arXiv</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects" class="content-section scroll-target">
+      <h2>Projects</h2>
+
+      <div class="project-entry">
+        <h3 class="project-title">InvariRank</h3>
+        <p>
+          This repository provides the package code and experiment pipeline for
+          InvariRank, an architecture for position-invariant and position-bias-aware
+          LLM-based recommendation reranking.
+        </p>
+        <!-- <p><strong>Related papers:</strong> SIGIR 2026, RecSys 2026</p> -->
+        <p><a href="https://github.com/ejbito/InvariRank">GitHub</a></p>
+      </div>
+    </section>
+
+    <section id="education" class="content-section scroll-target">
+      <h2>Education</h2>
+
+      <ul class="education-list">
+        <li class="education-item">
+          <div>
+            <p><strong>B.S., in Computer Science, RMIT University</strong></p>
+            <p>School of Computing Technologies</p>
+            <p>
+              Advisors:
+              <a href="https://scholar.google.com/citations?user=ZZl7bW8AAAAJ&amp;hl=en">Yongli Ren</a>
+              and
+              <a href="https://scholar.google.com/citations?user=Lwso-psAAAAJ&amp;hl=en">Estrid He</a>
+            </p>
+          </div>
+
+          <img
+            class="education-image"
+            src="assets/rmit.png"
+            alt="RMIT University logo"
+            onerror="this.hidden = true;"
+          >
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-narrow footer-inner">
+      <img
+        class="update-badge"
+        src="https://img.shields.io/badge/Last_Updated-Aug_2026-red"
+        alt="Lastest Update: Aug 2026"
+      >
+    </div>
+  </footer>
+
+</body>
 </html>
